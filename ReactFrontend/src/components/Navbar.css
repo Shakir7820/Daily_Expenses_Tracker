@@ -1,0 +1,90 @@
+
+.premium-navbar {
+    min-height: 68px;
+    padding: 10px 24px;
+    background: linear-gradient(110deg, #172033, #202d45) !important;
+    box-shadow: 0 4px 18px rgba(15, 23, 42, 0.16);
+    position: relative;
+    z-index: 1000;
+}
+
+.premium-navbar .navbar-brand {
+    color: #fff !important;
+    font-size: 21px;
+    font-weight: 750;
+    letter-spacing: -0.4px;
+}
+
+.premium-navbar .navbar-brand svg {
+    color: #70a5ff;
+    font-size: 23px;
+}
+
+.premium-navbar .navbar-nav {
+    align-items: center;
+    gap: 5px !important;
+}
+
+.premium-navbar .nav-link {
+    color: #d4dbea !important;
+    font-size: 14px;
+    font-weight: 550;
+    padding: 11px 13px !important;
+    border-radius: 8px;
+    white-space: nowrap;
+    transition: 0.25s ease;
+}
+
+.premium-navbar .nav-link svg {
+    color: #9db8e8;
+}
+
+.premium-navbar .nav-link:hover {
+    background: rgba(255, 255, 255, 0.10);
+    color: #fff !important;
+    transform: translateY(-1px);
+}
+
+.premium-navbar .nav-link:hover svg {
+    color: #fff;
+}
+
+.premium-navbar .btn-danger {
+    background: linear-gradient(135deg, #ef4444, #dc2626);
+    border: none;
+    border-radius: 8px;
+    padding: 10px 17px;
+    font-size: 14px;
+    font-weight: 650;
+    transition: 0.25s ease;
+}
+
+.premium-navbar .btn-danger:hover {
+    background: #b91c1c;
+    transform: translateY(-2px);
+}
+
+.premium-navbar .navbar-toggler {
+    border: 1px solid rgba(255,255,255,0.25);
+    box-shadow: none;
+}
+
+@media (max-width: 991px) {
+    .premium-navbar {
+        padding: 10px 16px;
+    }
+
+    .premium-navbar .navbar-nav {
+        align-items: stretch;
+        padding-top: 12px;
+    }
+
+    .premium-navbar .nav-link {
+        padding: 11px 14px !important;
+    }
+
+    .premium-navbar .btn-danger {
+        width: 100%;
+        text-align: left;
+    }
+}

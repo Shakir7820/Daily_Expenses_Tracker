@@ -1,0 +1,180 @@
+
+/* Main Page */
+
+.add-expense-page {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 15px;
+    background: #f4f6fb;
+}
+
+.add-expense-wrapper {
+    width: 100%;
+    max-width: 500px;
+}
+
+/* Heading */
+
+.add-expense-heading {
+    margin-bottom: 25px;
+}
+
+.add-expense-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #3867e8, #254dc5);
+    color: #fff;
+    border-radius: 18px;
+    font-size: 27px;
+    box-shadow: 0 8px 20px rgba(56, 103, 232, 0.25);
+}
+
+.add-expense-heading h2 {
+    color: #172033;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.add-expense-heading p {
+    color: #7b8496;
+    font-size: 14px;
+}
+
+/* Form Card */
+
+.add-expense-card {
+    background: #fff;
+    padding: 32px;
+    border: 1px solid #edf0f5;
+    border-radius: 18px;
+    box-shadow: 0 10px 35px rgba(23, 32, 51, 0.08);
+}
+
+/* Form Title */
+
+.expense-form-title {
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.expense-form-title h5 {
+    color: #172033;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 7px;
+}
+
+.expense-form-title h5 i {
+    color: #3867e8;
+}
+
+.expense-form-title span {
+    color: #8992a3;
+    font-size: 13px;
+}
+
+/* Labels */
+
+.add-expense-card .form-label {
+    color: #263247;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+/* Input Fields */
+
+.expense-input {
+    height: 50px;
+}
+
+.expense-input .input-group-text {
+    background: #f4f6fb;
+    border: 1px solid #e3e7ef;
+    border-right: none;
+    color: #3867e8;
+    padding: 0 15px;
+}
+
+.expense-input .form-control {
+    height: 50px;
+    background: #f4f6fb;
+    border: 1px solid #e3e7ef;
+    border-left: none;
+    font-size: 14px;
+    box-shadow: none;
+}
+
+.expense-input .form-control:focus {
+    background: #fff;
+    border-color: #3867e8;
+}
+
+.expense-input:focus-within .input-group-text {
+    background: #fff;
+    border-color: #3867e8;
+}
+
+.expense-input .form-control::placeholder {
+    color: #a0a8b7;
+}
+
+/* Submit Button */
+
+.add-expense-btn {
+    height: 50px;
+    border: none;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #3867e8, #254dc5);
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.add-expense-btn:hover {
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(56, 103, 232, 0.25);
+}
+
+.add-expense-btn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Footer */
+
+.expense-form-footer {
+    margin-top: 22px;
+    padding-top: 18px;
+    border-top: 1px solid #edf0f5;
+    color: #159765;
+    font-size: 12px;
+    text-align: center;
+}
+
+/* Responsive */
+
+@media (max-width: 576px) {
+    .add-expense-card {
+        padding: 25px 20px;
+    }
+
+    .add-expense-heading h2 {
+        font-size: 24px;
+    }
+
+    .add-expense-page {
+        padding: 30px 15px;
+    }
+}

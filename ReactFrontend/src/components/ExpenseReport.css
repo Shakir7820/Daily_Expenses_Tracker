@@ -1,0 +1,452 @@
+
+/* ================================
+   EXPENSE REPORT - MAIN PAGE
+================================ */
+.expense-report-page {
+    min-height: 100vh;
+    background: #f4f6fb;
+    padding-bottom: 30px;
+    color: #202d45;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.expense-report-page .container-fluid {
+    max-width: 1600px;
+}
+
+/* ================================
+   PAGE HEADER
+================================ */
+.expense-page-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.expense-header-icon {
+    width: 58px;
+    height: 58px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #3867e8, #254dc5);
+    color: #fff;
+    font-size: 23px;
+    box-shadow: 0 7px 18px rgba(56, 103, 232, 0.22);
+}
+
+.expense-page-header h3 {
+    color: #172033;
+    font-size: 25px;
+    font-weight: 750;
+}
+
+.expense-page-header p {
+    color: #8791a5;
+    font-size: 14px;
+}
+
+.report-label {
+    background: #e9efff;
+    color: #3867e8;
+    padding: 10px 17px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 650;
+}
+
+/* ================================
+   FILTER CARD
+================================ */
+.expense-filter-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 16px;
+    border: 1px solid #edf0f6;
+    box-shadow: 0 5px 22px rgba(31, 45, 75, 0.045);
+}
+
+.filter-heading h5 {
+    font-size: 17px;
+    font-weight: 700;
+    color: #202d45;
+}
+
+.filter-heading h5 i {
+    color: #3867e8;
+}
+
+.filter-heading small {
+    color: #929bad;
+    font-size: 13px;
+}
+
+.expense-label {
+    display: block;
+    color: #47536a;
+    font-size: 13px;
+    font-weight: 650;
+    margin-bottom: 8px;
+}
+
+.expense-input-group {
+    height: 46px;
+}
+
+.expense-input-group .input-group-text {
+    background: #f5f7fc;
+    border: 1px solid #e5e9f2;
+    color: #64748b;
+    border-radius: 9px 0 0 9px;
+}
+
+.expense-input-group .form-control {
+    border: 1px solid #e5e9f2;
+    border-left: 0;
+    border-radius: 0 9px 9px 0;
+    color: #344054;
+    font-size: 14px;
+    box-shadow: none;
+}
+
+.expense-input-group .form-control:focus {
+    border-color: #3867e8;
+    box-shadow: 0 0 0 3px rgba(56, 103, 232, 0.09);
+}
+
+/* ================================
+   BUTTONS
+================================ */
+.expense-search-btn {
+    height: 46px;
+    border: none;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #3867e8, #254dc5);
+    color: #fff;
+    font-weight: 650;
+    font-size: 14px;
+    transition: all 0.25s ease;
+}
+
+.expense-search-btn:hover {
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(56, 103, 232, 0.25);
+}
+
+.expense-reset-btn {
+    height: 46px;
+    border: 1px solid #e1e6ef;
+    border-radius: 9px;
+    background: #fff;
+    color: #64748b;
+    font-weight: 650;
+    font-size: 14px;
+    transition: all 0.25s ease;
+}
+
+.expense-reset-btn:hover {
+    background: #f1f4fa;
+    border-color: #cbd5e1;
+    color: #344054;
+}
+
+/* ================================
+   SUMMARY CARDS
+================================ */
+.expense-summary-card {
+    min-height: 145px;
+    padding: 24px;
+    border-radius: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(31, 45, 75, 0.06);
+    transition: transform 0.25s ease;
+}
+
+.expense-summary-card:hover {
+    transform: translateY(-4px);
+}
+
+.total-card {
+    background: linear-gradient(120deg, #3867e8, #254dc5);
+    color: #fff;
+}
+
+.count-card {
+    background: linear-gradient(120deg, #159b75, #087f61);
+    color: #fff;
+}
+
+.summary-content {
+    position: relative;
+    z-index: 1;
+}
+
+.summary-title {
+    display: block;
+    font-size: 14px;
+    font-weight: 550;
+    opacity: 0.85;
+    margin-bottom: 10px;
+}
+
+.summary-content h3 {
+    font-size: 29px;
+    font-weight: 750;
+    margin-bottom: 5px;
+}
+
+.summary-content small {
+    font-size: 12px;
+    opacity: 0.8;
+}
+
+.summary-icon {
+    width: 58px;
+    height: 58px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.17);
+    font-size: 25px;
+    color: #fff;
+}
+
+/* ================================
+   EXPENSE TABLE CARD
+================================ */
+.expense-table-card {
+    background: #fff;
+    border: 1px solid #edf0f6;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 5px 22px rgba(31, 45, 75, 0.045);
+}
+
+.expense-table-header {
+    padding: 22px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    border-bottom: 1px solid #edf0f6;
+}
+
+.expense-table-header h5 {
+    color: #202d45;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.expense-table-header h5 i {
+    color: #3867e8;
+}
+
+.expense-table-header small {
+    color: #929bad;
+    font-size: 12px;
+}
+
+.expense-count-badge {
+    padding: 8px 13px;
+    border-radius: 8px;
+    background: #eaf0ff;
+    color: #3867e8;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* ================================
+   TABLE
+================================ */
+.expense-custom-table {
+    min-width: 600px;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.expense-custom-table thead th {
+    background: #f7f8fc;
+    color: #64748b;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 16px 22px;
+    border-bottom: 1px solid #edf0f6;
+    white-space: nowrap;
+}
+
+.expense-custom-table tbody td {
+    padding: 17px 22px;
+    vertical-align: middle;
+    border-bottom: 1px solid #f0f2f7;
+    color: #47536a;
+    font-size: 13px;
+}
+
+.expense-custom-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.expense-custom-table tbody tr {
+    transition: background 0.2s ease;
+}
+
+.expense-custom-table tbody tr:hover {
+    background: #f8faff;
+}
+
+.expense-row-number {
+    width: 29px;
+    height: 29px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    background: #edf2ff;
+    color: #3867e8;
+    font-weight: 700;
+    font-size: 12px;
+}
+
+.expense-date {
+    color: #64748b;
+    white-space: nowrap;
+}
+
+.expense-date i {
+    color: #3867e8;
+}
+
+.expense-item-name {
+    color: #202d45;
+    font-weight: 650;
+}
+
+.expense-amount {
+    display: inline-block;
+    padding: 7px 12px;
+    background: #e9f8f1;
+    color: #139568;
+    border-radius: 8px;
+    font-weight: 750;
+    white-space: nowrap;
+}
+
+/* ================================
+   EMPTY STATE
+================================ */
+.expense-empty-icon {
+    width: 65px;
+    height: 65px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f0f3fa;
+    color: #9aa6ba;
+    border-radius: 50%;
+    font-size: 25px;
+}
+
+.expense-custom-table tbody h6 {
+    color: #344054;
+    font-weight: 700;
+}
+
+.expense-custom-table tbody p {
+    font-size: 13px;
+}
+
+/* ================================
+   TABLE FOOTER
+================================ */
+.expense-table-footer {
+    padding: 17px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    background: #f8faff;
+    border-top: 1px solid #edf0f6;
+}
+
+.expense-table-footer span {
+    color: #7d899e;
+    font-size: 13px;
+}
+
+.expense-table-footer strong {
+    color: #159b75;
+    font-size: 15px;
+}
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+@media (max-width: 767px) {
+    .expense-report-page .container-fluid {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .expense-page-header h3 {
+        font-size: 21px;
+    }
+
+    .expense-header-icon {
+        width: 49px;
+        height: 49px;
+        font-size: 20px;
+    }
+
+    .expense-filter-card {
+        padding: 18px;
+    }
+
+    .expense-summary-card {
+        min-height: 125px;
+        padding: 19px;
+    }
+
+    .summary-content h3 {
+        font-size: 24px;
+    }
+
+    .summary-icon {
+        width: 48px;
+        height: 48px;
+        font-size: 21px;
+    }
+
+    .expense-table-header {
+        padding: 18px;
+    }
+
+    .expense-table-footer {
+        padding: 15px 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .report-label {
+        font-size: 11px;
+    }
+
+    .expense-summary-card {
+        padding: 16px;
+    }
+
+    .summary-content h3 {
+        font-size: 21px;
+    }
+}
